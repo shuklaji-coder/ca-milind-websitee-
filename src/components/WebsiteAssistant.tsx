@@ -27,17 +27,17 @@ interface ChatMessage {
 }
 
 /**
- * Renders the user-provided circular chatbot avatar cleanly inside a circular frame.
+ * Renders the user's high-resolution circular robot avatar cleanly inside a round frame.
  */
 const ConciergeAvatarIcon: React.FC<{ size?: number }> = ({ size = 44 }) => (
   <div
     style={{ width: size, height: size }}
-    className="shrink-0 overflow-hidden rounded-full bg-pearl"
+    className="shrink-0 overflow-hidden rounded-full bg-navy"
   >
     <img
-      src="/images/chatbot-avatar.png"
+      src="/images/chatbot-avatar.jpg"
       alt="Website Practice Guide Assistant"
-      className="h-full w-full scale-[1.06] object-cover"
+      className="h-full w-full scale-[1.03] object-cover"
     />
   </div>
 );
