@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-navy: #102a43;
+    --color-gold: #c5a46d;
+    --color-pearl: #fafaf7;
+    --color-charcoal: #263746;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #fafaf7;
+    color: #263746;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #fafaf7;
+    color: #263746;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Playfair Display', Georgia, Cambria, 'Times New Roman', serif;
+  }
+
+  ::selection {
+    background-color: rgba(197, 164, 109, 0.25);
+    color: #102a43;
+  }
+}
+
+@layer utilities {
+  .editorial-container {
+    @apply mx-auto w-full max-w-[1320px] px-6 sm:px-10 lg:px-16;
+  }
+
+  .eyebrow-label {
+    @apply font-sans text-[11px] font-medium uppercase tracking-[0.24em] text-gold;
+  }
+
+  .hairline-gold {
+    @apply h-px bg-gold/45;
+  }
+
+  .hairline-navy {
+    @apply h-px bg-navy/15;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2.5 border border-gold bg-navy px-7 py-3.5 font-sans text-[13px] font-medium uppercase tracking-[0.16em] text-pearl transition-all duration-300 hover:bg-gold hover:text-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-pearl;
+  }
+
+  .btn-outline-gold {
+    @apply inline-flex items-center justify-center gap-2.5 border border-gold/70 bg-transparent px-7 py-3.5 font-sans text-[13px] font-medium uppercase tracking-[0.16em] text-pearl transition-all duration-300 hover:border-gold hover:bg-gold hover:text-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-navy;
+  }
+
+  .btn-outline-navy {
+    @apply inline-flex items-center justify-center gap-2.5 border border-navy/25 bg-transparent px-7 py-3.5 font-sans text-[13px] font-medium uppercase tracking-[0.16em] text-navy transition-all duration-300 hover:border-navy hover:bg-navy hover:text-pearl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-pearl;
+  }
+}
+
+/* Word-mask reveal clip helper */
+.mask-line {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+.mask-word {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+/* Subtle architectural grid background (non-stock SVG pattern) */
+.architectural-grid-dark {
+  background-image: linear-gradient(to right, rgba(197, 164, 109, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(197, 164, 109, 0.07) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+.architectural-grid-light {
+  background-image: linear-gradient(to right, rgba(16, 42, 67, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 42, 67, 0.045) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
